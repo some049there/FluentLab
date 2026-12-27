@@ -6,6 +6,7 @@ A single-file English study app with a Chinese interface. The ten built-in lesso
 
 | 版本 | 发布时间（东京） | 主要变化 |
 | --- | --- | --- |
+| [V2.1](./CHANGELOG.md#v21) | 2026-12-28 01:38 | 修正误选特效声，新增角色音色选择、问答试听和换人停顿 |
 | [V2.0](./CHANGELOG.md#v20) | 2026-12-27 23:43 | 新增 Practice Lab、录音与反馈、逐句点读、长文查词和 FL2 日课归档 |
 | [V1.0](./CHANGELOG.md#v10) | 2026-12-27 19:13 | 首版上线，提供三语课程、口语挑战、间隔复习和打卡笔记 |
 
@@ -15,7 +16,7 @@ A single-file English study app with a Chinese interface. The ten built-in lesso
 
 1. Download [FluentLab.html](./FluentLab.html) with GitHub’s **Download raw file** button. Open the saved file in a current desktop browser. GitHub’s source viewer cannot run the app.
 2. Choose a 10, 40, or 75 minute plan. Open **课程库 → 自由练习** for the built-in lessons. These topics never become overdue.
-3. Use the main play button for continuous dialogue. Open **三语文稿** and click an English sentence to play it once. Use the speaker icon for the whole turn. Browser voices vary by device.
+3. Use the main play button for continuous dialogue. Open **三语文稿** and click an English sentence to play it once. Use the speaker icon for the whole turn. Choose **对话声音** to preview the first exchange or change the voices for A and B. Browser voices vary by device.
 4. Select **完成打卡** to start a journal entry. Revisit saved expressions in **学习库**.
 
 No build step or API key is required for the core app.

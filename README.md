@@ -2,6 +2,15 @@
 
 A single-file English study app with a Chinese interface. The ten built-in lessons cover four interviews, three workplace situations, and three research discussions. Dialogues and companion readings include English, Chinese, and Japanese.
 
+## 版本更新 · Changelog
+
+| 版本 | 发布时间（东京） | 主要变化 |
+| --- | --- | --- |
+| [V2.0](./CHANGELOG.md#v20) | 2026-12-27 23:43 | 新增 Practice Lab、录音与反馈、逐句点读、长文查词和 FL2 日课归档 |
+| [V1.0](./CHANGELOG.md#v10) | 2026-12-27 19:13 | 首版上线，提供三语课程、口语挑战、间隔复习和打卡笔记 |
+
+[查看完整更新记录与历史版本](./CHANGELOG.md)
+
 ## Start a session
 
 1. Download [FluentLab.html](./FluentLab.html) with GitHub’s **Download raw file** button. Open the saved file in a current desktop browser. GitHub’s source viewer cannot run the app.

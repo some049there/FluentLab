@@ -4,6 +4,19 @@
 
 按版本从新到旧排列，时间为东京时间（JST）。各版的「查看该版文件」链接指向当时提交的 HTML，可在 GitHub 文件页点击 **Download raw file** 下载。
 
+## V2.1
+
+**2026-12-28 01:38** · [查看该版文件](https://github.com/some049there/FluentLab/blob/994736e2c7b1563d7446c158f56cd40760aa457b/FluentLab.html) · [对比 V2.0 与 V2.1](https://github.com/some049there/FluentLab/compare/0781c0f69e6da15074eb4bf8f329ab68cbac546b...994736e2c7b1563d7446c158f56cd40760aa457b)
+
+### 情景听力
+
+- 修正按列表顺序选择角色声音时可能误用特效音色的问题。自动选择会过滤已知特效声，优先使用符合口音偏好的常规英语音色。
+- 在「情景听力 → 对话声音」里，可为 A、B 分别选声音，试听单个角色或本课的第一轮问答。试听不会改变学习进度。
+- 如果浏览器同时提供美式和英式英语声音，可点「美英双声」让 A 读美式、B 读英式。选择保存在当前浏览器。若只检测到一种合适的同口音声音，两人默认共用。
+- 在轮流发言时增加短暂停顿，保留连续播放、整行朗读、英文单句点读和跟读功能。
+
+音色由设备和浏览器提供。使用上述设备语音功能无需 Google Cloud 账号。
+
 ## V2.0
 
 **2026-12-27 23:43** · [查看该版文件](https://github.com/some049there/FluentLab/blob/0781c0f69e6da15074eb4bf8f329ab68cbac546b/FluentLab.html) · [对比 V1.0 与 V2.0](https://github.com/some049there/FluentLab/compare/fa931800e523574b9bfe16b3e2087a3042bea6cd...0781c0f69e6da15074eb4bf8f329ab68cbac546b)
